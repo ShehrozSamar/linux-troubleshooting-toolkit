@@ -1,0 +1,10 @@
+# Editor and OS noise
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
+
+# Local report output
+*.log
+reports/
